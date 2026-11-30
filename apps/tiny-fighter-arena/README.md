@@ -18,4 +18,3 @@ npm run build
 ---
 
 Made with 💜 by [pollinations.ai](https://pollinations.ai)
-" path="/home/g33ky/projects/pollinations/apps/tiny-fighter-arena/README.md"

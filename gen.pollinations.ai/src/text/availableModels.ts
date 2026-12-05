@@ -643,16 +643,6 @@ const models: ModelDefinition[] = [
         transform: createReasoningEffortTransform("toggle"),
     },
     {
-        name: "qwen/qwen4-35b-a3b",
-        config: portkeyConfig["qwen4-35b-a3b-alibaba"],
-        transform: forcedToolWithoutReasoning,
-    },
-    {
-        name: "qwen/qwen4-35b-a3b:vercel",
-        config: portkeyConfig["qwen4-35b-a3b-vercel"],
-        transform: forcedToolWithoutReasoning,
-    },
-    {
         name: "qwen/qwen4-max",
         config: portkeyConfig["qwen4-max-alibaba"],
         transform: forcedToolWithoutReasoning,
@@ -706,12 +696,6 @@ const models: ModelDefinition[] = [
         name: "qwen/qwen3-vl-30b-a3b-instruct:openrouter:deepinfra",
         config: portkeyConfig["qwen3-vl-30b-openrouter"],
         transform: stripReasoning,
-    },
-    {
-        name: "qwen/qwen3-vl-235b-a22b-thinking",
-        config: portkeyConfig["qwen3-vl-235b-a22b-thinking"],
-        // Alibaba thinking-only model; strip "none" to preserve always-on reasoning.
-        transform: mandatoryReasoning,
     },
     {
         name: "qwen/qwen3-vl-235b-a22b-thinking:openrouter:novita-bf16",
@@ -1422,8 +1406,8 @@ const models: ModelDefinition[] = [
         transform: mandatoryReasoning,
     },
     {
-        name: "moonshotai/kimi-k2.7-code:openrouter:coreweave-int4",
-        config: portkeyConfig["kimi-code-openrouter-coreweave"],
+        name: "moonshotai/kimi-k2.7-code:openrouter:streamlake",
+        config: portkeyConfig["kimi-code-openrouter-streamlake"],
         transform: mandatoryReasoning,
     },
     {
@@ -1500,26 +1484,12 @@ const models: ModelDefinition[] = [
         config: portkeyConfig["tencent/hy4-preview"],
     },
     {
-        name: "upstage/solar-mini-4-5",
-        config: portkeyConfig["upstage/solar-mini-4-5"],
-    },
-    {
         name: "thinkingmachines/inkling-2-mini",
         config: portkeyConfig["thinkingmachines/inkling-2-mini"],
     },
     {
         name: "thinkingmachines/inkling-small",
         config: portkeyConfig["thinkingmachines/inkling-small"],
-    },
-    {
-        name: "thinkingmachines/inkling",
-        config: portkeyConfig["thinkingmachines/inkling"],
-        transform: mandatoryReasoning,
-    },
-    {
-        name: "thinkingmachines/inkling:vercel:togetherai",
-        config: portkeyConfig["thinkingmachines/inkling:vercel:togetherai"],
-        transform: pipe(mediaToVercelFiles, mandatoryReasoning),
     },
     {
         name: "nvidia/nemotron-3-ultra",
@@ -1550,10 +1520,6 @@ const models: ModelDefinition[] = [
         name: "nvidia/nemotron-3.5-super-vl:openrouter:together",
         config: portkeyConfig["nemotron-3.5-super-vl-openrouter-together"],
         transform: fireworksThinking,
-    },
-    {
-        name: "xiaomi/mimo-v2.5",
-        config: portkeyConfig["xiaomi/mimo-v2.5"],
     },
     {
         name: "xiaomi/mimo-v2.6-flash",
@@ -1604,12 +1570,12 @@ const models: ModelDefinition[] = [
     },
     {
         name: "z-ai/glm-5.2",
-        config: portkeyConfig["zai-org/GLM-5.2"],
+        config: portkeyConfig["glm-5.2-openrouter-zai"],
         transform: fireworksThinking,
     },
     {
-        name: "z-ai/glm-5.2:openrouter:z-ai-fp8",
-        config: portkeyConfig["glm-5.2-openrouter-zai"],
+        name: "z-ai/glm-5.2:deepinfra",
+        config: portkeyConfig["zai-org/GLM-5.2"],
         transform: fireworksThinking,
     },
     {
@@ -1664,10 +1630,6 @@ const models: ModelDefinition[] = [
     {
         name: "tencent/hy3",
         config: portkeyConfig["tencent/hy3"],
-    },
-    {
-        name: "inclusionai/ling-3.2-flash",
-        config: portkeyConfig["inclusionai/ling-3.2-flash"],
     },
     {
         name: "inclusionai/ling-3.2-air",

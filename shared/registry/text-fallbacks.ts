@@ -1446,19 +1446,6 @@ export const TEXT_FALLBACKS = {
             },
         },
     },
-    "qwen/qwen3-vl-235b-a22b-thinking": {
-        "qwen/qwen3-vl-235b-a22b-thinking:openrouter:novita-bf16": {
-            supportedParameters: CHAT_PARAMETERS.openRouterQwenVl,
-            provider: "openrouter",
-            addedDate: new Date("2026-09-01").getTime(),
-            cost: {
-                promptTextTokens: perMillion(0.98) * 1.055,
-                promptImageTokens: perMillion(0.98) * 1.055,
-                completionTextTokens: perMillion(3.95) * 1.055,
-                completionReasoningTokens: perMillion(3.95) * 1.055,
-            },
-        },
-    },
     "z-ai/glm-5.4": {
         "z-ai/glm-5.4:openrouter:primeintellect": {
             supportedParameters: CHAT_PARAMETERS.openRouterGlm54,

@@ -674,10 +674,6 @@ export const portkeyConfig: PortkeyConfigMap = {
         "cohere/command-a-plus",
         "Cohere",
     ),
-    "xiaomi/mimo-v2.5": createPinnedOpenRouterConfig(
-        "xiaomi/mimo-v2.5",
-        "xiaomi/fp8",
-    ),
     "minimax/minimax-m2.7": createPinnedOpenRouterConfig(
         "minimax/minimax-m2.7",
         "groq",
@@ -691,10 +687,6 @@ export const portkeyConfig: PortkeyConfigMap = {
         createDeepInfraModelConfig({ model: "XiaomiMiMo/MiMo-V2.6-Flash" }),
     "xiaomi/mimo-v2.6-pro:deepinfra": () =>
         createDeepInfraModelConfig({ model: "XiaomiMiMo/MiMo-V2.6-Pro" }),
-    "inclusionai/ling-3.2-flash": () =>
-        createOpenRouterModelConfig({
-            model: "inclusionai/ling-3.2-flash",
-        }),
     "inclusionai/ling-3.2-air": () =>
         createOpenRouterModelConfig({
             model: "inclusionai/ling-3.2-air",
@@ -1711,12 +1703,6 @@ export const portkeyConfig: PortkeyConfigMap = {
                 },
             },
         }),
-    "qwen3-vl-235b-a22b-thinking": () =>
-        createAlibabaModelConfig({
-            model: "qwen3-vl-235b-a22b-thinking",
-        }),
-
-    // -- OpenRouter (StepFun) -------------------------------------------------
     "stepfun/step-3.5-flash": () =>
         createOpenRouterModelConfig({
             model: "stepfun/step-3.5-flash",

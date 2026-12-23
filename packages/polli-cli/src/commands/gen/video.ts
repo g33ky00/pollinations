@@ -18,7 +18,7 @@ export function createVideoCommand() {
         .option("--width <n>", "Video width", "1024")
         .option("--height <n>", "Video height", "1024")
         .option("--duration <n>", "Duration in seconds (1-30)")
-        .option("--aspect-ratio <ratio>", "16:9 or 9:16")
+        .option("--aspect-ratio <ratio>", "Aspect ratio (e.g., 16:9, 9:16, 4:3)")
         .option("--audio", "Include AI soundtrack")
         .option("--seed <n>", "Random seed")
         .option("--image <url>", "Reference frame URL")

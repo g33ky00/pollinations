@@ -37,7 +37,11 @@ function errorResponse(status: number, message: string, headers?: Headers) {
 async function upstreamErrorMessage(response: Response): Promise<string> {
     const text = await response.text();
     try {
-        return JSON.parse(text).error?.message ?? text;
+        const parsed = JSON.parse(text);
+        const error = parsed?.error;
+        if (typeof error === "string") return error;
+        if (error?.message) return error.message;
+        return text;
     } catch {
         return text;
     }
